@@ -288,3 +288,7 @@ All repositories are openly documented to support the community and advance shar
 ---
 
 *Built with research-and-development mindset. Powered by repurposed hardware. Governed by open standards. Owned entirely. Proven in operation.*
+
+## License
+
+See [LICENSING.md](LICENSING.md) for the exact scope.
